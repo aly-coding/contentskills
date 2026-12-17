@@ -1,0 +1,56 @@
+{
+  "_about": "The Upskill PM brand look as a private theme. Pass slug, extends, title, summary and manifest to contentskills_create_theme (or contentskills_update_theme once it exists). It builds on \"tech\" because tech is recolorable: its own pieces take these colours, not only the shared ones.",
+  "slug": "upskillpm",
+  "extends": "tech",
+  "title": "Upskill PM",
+  "summary": "Upskill PM brand: deep navy canvas, one warm orange accent, heavy white capitals, clean product-builder cards with soft rounded corners. For a PM leader who builds software and teaches others to build, scale and break into product management.",
+  "manifest": {
+    "look": {
+      "surface": "#232D52",
+      "ink": "#FFFFFF",
+      "dim": "#A9B1CC",
+      "line": "#33406B",
+      "accent": "#E8983A",
+      "accent2": "#F4C27F",
+      "head": "Inter Tight",
+      "headWeight": 800,
+      "body": "Inter Tight",
+      "mono": "Space Mono",
+      "card": "flat",
+      "radius": 28
+    },
+    "colors": {
+      "bg": "#1B2341",
+      "ink": "#11172D",
+      "coal": "#1B2341",
+      "graphite": "#232D52",
+      "rule": "#33406B",
+      "white": "#FFFFFF",
+      "bone": "#F3F4F8",
+      "dim": "#A9B1CC",
+      "mute": "#5E6A92",
+      "signal": "#E8983A",
+      "accent": "#E8983A",
+      "violet": "#F4C27F",
+      "mint": "#FFFFFF",
+      "amber": "#E8983A",
+      "rose": "#C97A22"
+    },
+    "frame": {
+      "background": "#1B2341",
+      "headingFont": "Inter Tight",
+      "headingColor": "#FFFFFF"
+    },
+    "fonts": {
+      "head": "\"Inter Tight\"",
+      "sans": "\"Inter Tight\"",
+      "mono": "\"Space Mono\""
+    },
+    "pieceFonts": [
+      "800 20px \"Inter Tight\"",
+      "900 20px \"Inter Tight\"",
+      "600 20px \"Inter Tight\"",
+      "700 20px \"Space Mono\""
+    ]
+  }
+}

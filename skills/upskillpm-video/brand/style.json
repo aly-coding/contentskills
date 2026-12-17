@@ -1,0 +1,50 @@
+{
+  "name": "upskillpm",
+  "theme": "upskillpm",
+  "made": "2026-12-17",
+  "colors": {
+    "accent": "#E8983A",
+    "accent2": "#F4C27F",
+    "accent3": "#FFFFFF",
+    "ink": "#1B2341",
+    "paper": "#F3F4F8"
+  },
+  "fonts": {
+    "display": "Inter",
+    "text": "Inter"
+  },
+  "captions": {
+    "name": "Upskill PM caps",
+    "font": "Inter",
+    "weight": 800,
+    "size": 6.6,
+    "case": "upper",
+    "color": "#FFFFFF",
+    "tracking": 0,
+    "highlight": {"mode": "color", "color": "#E8983A"},
+    "background": {"mode": "none"},
+    "future": "hide",
+    "words": 3,
+    "shadow": "strong"
+  },
+  "grade": {
+    "warmth": 0.05,
+    "saturation": 0.05,
+    "contrast": 0.08,
+    "brightness": 0,
+    "fade": 0,
+    "grain": 0,
+    "vignette": 0.08
+  },
+  "pace": {
+    "cutsPerSecond": 0.5,
+    "medianShot": 1.8,
+    "textOnScreen": 0.7
+  },
+  "notes": [
+    "Upskill PM: navy #1B2341, orange #E8983A, Inter Bold. Captions are all caps, word by word, the spoken word in orange.",
+    "Talking-head shorts (Leila Hormozi style): one to three words per caption, punch-in zooms on key lines, no dead air, a hook headline on screen from frame 1, an orange progress bar.",
+    "colors: accent = the colour that pops, ink = the dark surface, paper = the light one."
+  ],
+  "prefs": []
+}
