@@ -28,6 +28,7 @@ Start a spec by copying the template's `example.json`. Paths in a spec are relat
 | [chatgpt-visual-codes](chatgpt-visual-codes/) | storyboard | A talking-head list of slash commands: a label over the hook, then for each command the ChatGPT app where it is typed and sent, and the picture it makes popping up; one-word captions at a fixed spot. Takes the raw recording. |
 | [pointer-bad-good-great](pointer-bad-good-great/) | storyboard | A talking-head ranking: for each question, three tiles above the head under BAD, GOOD and GREAT stay blurred until the speaker points at each and names it; the question sits on a pill over the chest. |
 | [pointer-paid-free](pointer-paid-free/) | storyboard | A talking-head comparison of paid tools and their free replacements: for each pair, two tiles above the head (the paid tool and its price under PAID, the free one and "$0" under FREE) stay blurred until the speaker points at each. |
+| [upskillpm-longform](upskillpm-longform/) | direct | A 16:9 long-form edit in the Upskill PM look: a class lecture (pauses out, title card, chapter banners) or a Diary of a CEO style interview (cold open, title sting, name lower thirds), with YouTube chapters and an SRT. |
 
 ## Making a template
 

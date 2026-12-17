@@ -1,0 +1,15 @@
+{
+  "mode": "lecture",
+  "video": "raw/product-strategy-part-1.mp4",
+  "words": "words.json",
+  "trim": {"gap": 0.8, "pad": 0.2},
+  "title": "Product Strategy",
+  "subtitle": "Part 1 · PM interview prep",
+  "chapters": [
+    {"at": 0, "title": "It's how you think, not the answer"},
+    {"at": 74, "title": "Run of show"},
+    {"at": 103, "title": "Should Samsung go into gaming?"},
+    {"at": 148, "title": "What interviewers score"}
+  ],
+  "cut": [{"start": 610, "end": 655}]
+}

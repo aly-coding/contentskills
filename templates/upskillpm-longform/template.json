@@ -1,0 +1,21 @@
+{
+  "id": "upskillpm-longform",
+  "title": "Upskill PM long-form (16:9)",
+  "kind": "direct",
+  "summary": "A landscape long-form edit in the Upskill PM look: a class lecture (pauses taken out, title card, chapter banners) or a Diary of a CEO style interview (cold open of the best moments, title sting, name lower thirds, chapter banners). Writes out/cut.mp4 (1920x1080), out/chapters.txt (YouTube chapters), out/captions.srt and out/edl.json.",
+  "inputs": {
+    "video": "the 16:9 recording, for example \"raw/lecture.mp4\" (any size: it is fitted into 1920x1080 on navy)",
+    "mode": "\"lecture\" (default) or \"interview\"",
+    "words": "optional words.json (a transcribe job's output): takes out long pauses and writes the SRT",
+    "trim": "{gap, pad}: pauses longer than gap seconds go (default 0.8), pad seconds kept either side (0.2); false keeps everything",
+    "cut": "[{start, end}]: stretches to drop (original times): a tech hiccup, a break, an off-topic aside",
+    "title": "title card text (false: no title card); subtitle: the line under it in orange",
+    "chapters": "[{at, title}]: chapter starts in the original recording; each gets a banner and a YouTube chapter",
+    "speakers": "[{name, role, at, seconds}]: name lower thirds (interview), at = original time",
+    "teaser": "[{start, end}]: the cold open, strongest moments first (interview); teaserLabel (\"COMING UP\")",
+    "progressBar": "true draws the orange progress bar along the bottom (default false for long-form)",
+    "watermark": "corner mark (default \"UPSKILL PM\"; false hides it)",
+    "lufs": "loudness target (default -14)"
+  },
+  "uses": ["ffmpeg only: renders projects/<project>/out/cut.mp4 directly (landscape; the 9:16 pipeline cannot make it)", "fonts: library/_shared/signature/fonts/Inter-ExtraBold.ttf, Inter-SemiBold.ttf"]
+}

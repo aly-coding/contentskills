@@ -590,6 +590,22 @@
    "piece": "overlays/graphic-fly",
    "description": "A storm of phone-shaped stills shooting out of a vanishing point and flying past the viewer, faster and faster. For \"so much content\". Props: images, count, at, for, life, x, y, cardW, accel.",
    "over": true
+  },
+  {
+   "id": "hook-headline",
+   "name": "Hook headline",
+   "group": "Words",
+   "piece": "overlays/hook-headline",
+   "description": "The hook as a headline above the head, fully on screen on the first frame: heavy capitals on a solid card in the theme's surface, chosen words in the accent, an accent rule under it, an optional small kicker. For the first three seconds of a talking-head short. Props: text, accent (words to colour), kicker, y, size, width, enter (false: up at t 0), card (false: words on the footage), align.",
+   "over": true
+  },
+  {
+   "id": "progress-bar",
+   "name": "Progress bar",
+   "group": "Data",
+   "piece": "overlays/progress-bar",
+   "description": "A thin bar along the bottom of the frame that fills in the accent as the video plays, full on the last frame. One entry from 0 to the end of the video with \"life\" (or length) set to that span. Props: length, y, height, color, track (opacity of the empty part), from.",
+   "over": true
   }
  ]
 }

@@ -168,6 +168,8 @@ const SKILLS = [
   ['viral-hooks', 'writing'], ['repurpose', 'writing'], ['post-scheduler', 'writing'],
   ['make-video', 'video'], ['quality-check', 'video'], ['reverse-engineer', 'video'],
   ['generate', 'local'], ['personal-brand-os', 'local'], ['setup', 'writing'],
+  // Aly's own: the Upskill PM brand, formats and rules on top of make-video.
+  ['upskillpm-video', 'video'],
   // One walkthrough per platform for a beginner, each running the skills above in order.
   ['automate-instagram', 'writing'], ['automate-youtube', 'writing'], ['automate-linkedin', 'writing'], ['automate-facebook', 'writing'], ['automate-twitter', 'writing'],
 ];
